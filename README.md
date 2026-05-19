@@ -2,6 +2,8 @@
 
 Impulse Dungeon is a Go CLI application that processes dungeon challenge events and prints normalized event messages plus a final report for each player.
 
+The version with the source code split across responsibility-focused files is available in the `split-main` branch.
+
 ## Requirements
 
 - Go 1.22 or newer
