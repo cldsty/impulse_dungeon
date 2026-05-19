@@ -67,7 +67,15 @@ Final report:
 
 ## Project Structure
 
-- `main.go` - application code: CLI entry point, config loading, event parsing, engine, player model, and time helpers
+- `main.go` - CLI entry point and application wiring
+- `config.go` - configuration model and JSON loading
+- `event.go` - event constants, event model, event file loading, and event parsing
+- `player.go` - player model, player statuses, and player creation
+- `engine.go` - engine construction, event dispatch, run loop, and normalized event output
+- `handlers.go` - event-specific player state handlers
+- `rules.go` - dungeon rules, movement checks, completion checks, and challenge finalization
+- `report.go` - final report formatting and aggregate calculations
+- `timeutil.go` - time parsing and duration formatting helpers
 - `*_test.go` - unit and integration tests
 - `config.json`, `events` - sample input files
 
